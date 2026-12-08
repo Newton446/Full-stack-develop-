@@ -1,0 +1,112 @@
+body{
+  margin: 20px;
+  border-radius: 10px;
+}
+
+.visit-saar{
+  width: 400px;
+  margin: 50px auto;
+  padding: 2px 2px 2px 2px;
+  display: flex;
+  justify-content: space-around;
+  background-color: #6598ce;
+  color: white;
+  border:none;
+  text-align: center;
+  font-size: 30px;
+  border-radius: 5px;
+}
+
+.saar{
+  width: 400px;
+  margin: 40px auto;
+  padding: 5px 5px 5px 5px;
+  display: flex;
+  justify-content: space-around;
+  background-color: #6598ce;
+  color: white;
+  border:none;
+  text-align: center;
+  font-size: 20px;
+  border-radius: 5px;
+}
+
+#Tour{
+  background-image: url("images/saarbrucker.jpeg");
+  background-size: cover;
+  padding: 10px 0 200px 0;
+  margin:10px 10px 10px 10px;
+  border-radius: 7px;
+}
+
+.saar-btn{
+  text-align: center;
+  margin: 10px 40px 10px 40px;
+  font-size: 30px;
+}
+
+#saar-std{
+  margin: 10px 10px 10px 10px;
+  display: flex;
+  flex: 1m;
+
+}
+
+.pic1{
+  width: 200px;
+  height: 200px;
+  border-radius: 200px;
+}
+
+.pic2{
+  width: 200px;
+  border-radius: 100px;
+}
+
+.pic3{
+  width: 200px;
+  border-radius: 100px;
+}
+
+.section1{
+  border: none ;
+  text-align: center;
+  margin: 0px 5px 0px 5px;
+  padding: 5px 5px 5px 5px;
+}
+
+.section2{
+  border:none;
+  text-align: center;
+  margin: 0px 5px 0px 5px;
+  padding: 5px 5px 5px 5px;
+}
+
+.section3{
+  border: none;
+  text-align: center;
+  margin: 0px 5px 0px 5px;
+  padding: 5px 5px 5px 5px;
+}
+
+.saar-tour{
+  width: 400px;
+  margin: 0px auto;
+  padding: 10px 10px 10px 10px;
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  border: 3px solid #5C9EAD;
+  background-color: #5C9EAD;
+  color: white;
+  border-bottom: 6px solid #326273;
+}
+
+.eli{
+  width: 200px;
+}
+
+.New2{
+  width: 400px;
+  text-align: center;
+}
